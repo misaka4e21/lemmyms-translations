@@ -201,7 +201,7 @@
     "registration_closed": "إنشاء الحسابات معطل",
     "enable_nsfw": "اسمح بالمحتوى الحساس",
     "expand_here": "وسّعه مِن هنا",
-    "lemmy_instance_setup": "تنصيب مثيل Lemmy",
+    "lemmy_instance_setup": "تنصيب مثيل LemmyMS",
     "show_nsfw": "أظهر المحتوى الحساس",
     "inbox_for": "صندوق الوارد ل <1>{{user}}</1>",
     "show_context": "أظهر السياق",

@@ -20,6 +20,6 @@
     "notification_mod_action_body": "Une action de modération a été prise à votre encorde.<br>Raison : {reason}<br>Veuillez visiter la page <a href=\"{inbox_link}\">modlog</a> pour en savoir plus.",
     "notification_mod_action_reverted_subject": "Une action de modération {kind} à votre encorde à été levée",
     "notification_mod_action_reverted_body": "Une action de modération à votre encorde à été levée.<br>Raison : {reason}<br>Veuillez visiter la page <a href=\"{inbox_link}\">modlog</a> pour plus d'information",
-    "welcome_post_title": "Bienvenue sur Lemmy !",
+    "welcome_post_title": "Bienvenue sur LemmyMS !",
     "mention_from_x": "{username} vous a mentionné"
 }

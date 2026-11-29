@@ -150,8 +150,8 @@
     "show_nsfw": "Zobrazovat citlivý obsah",
     "nsfw": "Citlivý obsah",
     "theme": "Motiv",
-    "support_lemmy": "Podpořit Lemmy",
-    "join_lemmy": "Přidejte se k Lemmy",
+    "support_lemmy": "Podpořit LemmyMS",
+    "join_lemmy": "Přidejte se k LemmyMS",
     "registration_closed": "Registrace uzavřena",
     "enable_nsfw": "Povolit citlivý obsah",
     "no": "ne",
@@ -213,7 +213,7 @@
     "report_created": "Hlášení vytvořeno.",
     "resolved_by": "Vyřešil/a <1></1>",
     "reporter": "Ohlašovatel",
-    "private_message_disclaimer": "Varování: Soukromé zprávy v Lemmy nejsou zabezpečené. Pro posílání zabezpečených zpráv si prosím vytvořte účet na <1> Element.io </1>.",
+    "private_message_disclaimer": "Varování: Soukromé zprávy v LemmyMS nejsou zabezpečené. Pro posílání zabezpečených zpráv si prosím vytvořte účet na <1> Element.io </1>.",
     "active_users_in_the_last_six_months_0": "{{formattedCount}} aktivní uživatel za posledních 6 měsíců",
     "active_users_in_the_last_six_months_1": "{{formattedCount}} aktivní uživatelé za posledních 6 měsíců",
     "active_users_in_the_last_six_months_2": "{{formattedCount}} aktivních uživatelů za posledních 6 měsíců",
@@ -398,6 +398,6 @@
     "locked_post": "Uzamčený příspěvek",
     "deleted_post": "Smazat příspěvek",
     "deleted_comment": "Smazaný komentář",
-    "community_not_logged_in_alert": "Nejste přihlášeni. Můžete ovšem odebírat z jiného Fediverse účtu, např. Lemmy nebo Mastodon. Pokud tak chcete učinit, zkopírujte následující do vyhledávání na vaší instanci: <1>!{{community}}@{{instance}}</1>",
+    "community_not_logged_in_alert": "Nejste přihlášeni. Můžete ovšem odebírat z jiného Fediverse účtu, např. LemmyMS nebo Mastodon. Pokud tak chcete učinit, zkopírujte následující do vyhledávání na vaší instanci: <1>!{{community}}@{{instance}}</1>",
     "appointed_mod": "Jmenovaný moderátorem"
 }

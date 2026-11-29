@@ -547,7 +547,7 @@
     "import_success": "Налаштування успішно імпортовано!",
     "import_export_section_title": "Налаштування імпорту/експорту",
     "import_export_section_description": "Імпортуйте та експортуйте налаштування вашого облікового запису у форматі JSON",
-    "export_file_name": "lemmy_user_settings",
+    "export_file_name": "lemmyms_user_settings",
     "export": "Експортувати",
     "import": "Імпортувати",
     "exporting": "Експортується",
