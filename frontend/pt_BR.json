@@ -1046,5 +1046,9 @@
     "email_verification_link_unavailable": "Este link de verificação não é válido, expirou ou já foi usado.",
     "email_verification_already_confirmed_hint": "Se você já confirmou seu e-mail, pode fazer login.",
     "email_verification_failed": "Não foi possível verificar seu e-mail no momento. Verifique sua conexão e tente novamente.",
-    "email_verification_retry": "Tente novamente"
+    "email_verification_retry": "Tente novamente",
+    "community_visibility_home_hidden_public": "Apenas local (pública)",
+    "community_visibility_home_hidden_public_desc": "Qualquer pessoa nesta instância pode navegar nesta comunidade. Ela não é federada e suas publicações não aparecem no feed Todas.",
+    "community_visibility_home_hidden_followers": "Apenas local (seguidores aprovados)",
+    "community_visibility_home_hidden_followers_desc": "Somente seguidores aprovados, moderadores e administradores desta instância podem navegar na comunidade. Ela não é federada e suas publicações não aparecem no feed Todas."
 }

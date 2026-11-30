@@ -482,5 +482,9 @@
     "failed_to_delete_picture": "Nepavyko ištrinti paveikslėlio: {{filename}}",
     "unblock_community": "Atblokuoti bendruomenę",
     "blocks": "Draudimai",
-    "none_found": "Nerasta."
+    "none_found": "Nerasta.",
+    "community_visibility_home_hidden_public": "Tik vietinė (vieša)",
+    "community_visibility_home_hidden_public_desc": "Šioje svetainėje bendruomenę gali naršyti visi. Ji nėra federuojama, o jos įrašai nerodomi sraute „Visi“.",
+    "community_visibility_home_hidden_followers": "Tik vietinė (patvirtinti sekėjai)",
+    "community_visibility_home_hidden_followers_desc": "Bendruomenę gali naršyti tik patvirtinti šios svetainės sekėjai, moderatoriai ir administratoriai. Ji nėra federuojama, o jos įrašai nerodomi sraute „Visi“."
 }

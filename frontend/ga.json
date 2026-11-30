@@ -320,5 +320,9 @@
     "denied": "diúltaithe",
     "restored_post": "Postáil athchóirithe",
     "removed_comment": "Trácht a Bhaint",
-    "restored_comment": "Trácht athchóirithe"
+    "restored_comment": "Trácht athchóirithe",
+    "community_visibility_home_hidden_public": "Logánta amháin (poiblí)",
+    "community_visibility_home_hidden_public_desc": "Is féidir le duine ar bith ar an bhfreastalaí seo an pobal seo a bhrabhsáil. Ní dhéanann sé cónaidhm agus ní thaispeántar a phoist sa bhfotha Uile.",
+    "community_visibility_home_hidden_followers": "Logánta amháin (leanúna ceadaithe)",
+    "community_visibility_home_hidden_followers_desc": "Ní féidir ach le leanúna ceadaithe, modhnóirí agus riarthóirí ar an bhfreastalaí seo an pobal a bhrabhsáil. Ní dhéanann sé cónaidhm agus ní thaispeántar a phoist sa bhfotha Uile."
 }

@@ -671,5 +671,9 @@
     "show_content": "Mostrar conteúdo",
     "donation_dialog_title": "Apoiar o desenvolvimento do LemmyMS",
     "donation_dialog_button_donate": "Doar",
-    "donation_dialog_button_hide": "Esconder"
+    "donation_dialog_button_hide": "Esconder",
+    "community_visibility_home_hidden_public": "Apenas local (pública)",
+    "community_visibility_home_hidden_public_desc": "Qualquer pessoa nesta instância pode navegar nesta comunidade. Ela não é federada e as suas publicações não aparecem no feed Todas.",
+    "community_visibility_home_hidden_followers": "Apenas local (seguidores aprovados)",
+    "community_visibility_home_hidden_followers_desc": "Apenas seguidores aprovados, moderadores e administradores desta instância podem navegar na comunidade. Ela não é federada e as suas publicações não aparecem no feed Todas."
 }

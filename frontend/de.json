@@ -765,5 +765,9 @@
     "registration_username_required": "Für die Registrierung ist ein Benutzername erforderlich",
     "person_is_banned_from_community": "Du wurdest aus dieser Community gebannt",
     "no_id_given": "Entweder der Name oder die ID muss angegeben werden",
-    "missing_alt_text": "Du kannst das Bild in einem kurzen Text (alt text) beschreiben, um sehbehinderten Menschen zu helfen."
+    "missing_alt_text": "Du kannst das Bild in einem kurzen Text (alt text) beschreiben, um sehbehinderten Menschen zu helfen.",
+    "community_visibility_home_hidden_public": "Nur lokal (öffentlich)",
+    "community_visibility_home_hidden_public_desc": "Alle auf dieser Instanz können diese Community ansehen. Sie föderiert nicht und ihre Beiträge erscheinen nicht im Alle-Feed.",
+    "community_visibility_home_hidden_followers": "Nur lokal (genehmigte Follower)",
+    "community_visibility_home_hidden_followers_desc": "Nur genehmigte Follower, Moderatoren und Administratoren dieser Instanz können diese Community ansehen. Sie föderiert nicht und ihre Beiträge erscheinen nicht im Alle-Feed."
 }

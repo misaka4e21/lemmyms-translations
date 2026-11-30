@@ -878,5 +878,9 @@
     "cannot_combine_community_id_and_multi_community_id": "Ne može se kombinirati ID zajednice i ID multi-zajednice",
     "multi_community_entry_limit_reached": "Dosegnuto maksimalno ograničenje unosa za multi-zajednicu",
     "too_many_requests": "Previše zahtjeva",
-    "cannot_leave_mod": "Ne može se napustiti uloga moderatora"
+    "cannot_leave_mod": "Ne može se napustiti uloga moderatora",
+    "community_visibility_home_hidden_public": "Samo lokalno (javno)",
+    "community_visibility_home_hidden_public_desc": "Svatko na ovoj instanci može pregledavati ovu zajednicu. Ne federira se i njezine se objave ne prikazuju u općem feedu.",
+    "community_visibility_home_hidden_followers": "Samo lokalno (odobreni pratitelji)",
+    "community_visibility_home_hidden_followers_desc": "Samo odobreni pratitelji, moderatori i administratori na ovoj instanci mogu pregledavati zajednicu. Ne federira se i njezine se objave ne prikazuju u općem feedu."
 }

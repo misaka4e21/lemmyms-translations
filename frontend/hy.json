@@ -78,5 +78,9 @@
     "view_all_comments": "Դիտել բոլոր մեկնաբանությունները",
     "upload_too_large": "Վերբեռնված նկարը չափազանց մեծ է։",
     "too_many_images_upload": "{{formattedCount}}-ից ավել նկարներ չեք կարող վերբեռնել։ Ընտրեք միայն մեկ նկար։",
-    "too_many_images_upload_plural": "{{formattedCount}}-ից ավել նկարներ չեք կարող վերբեռնել։ Ընտրեք ավելի քիչ նկարներ։"
+    "too_many_images_upload_plural": "{{formattedCount}}-ից ավել նկարներ չեք կարող վերբեռնել։ Ընտրեք ավելի քիչ նկարներ։",
+    "community_visibility_home_hidden_public": "Միայն տեղական (հանրային)",
+    "community_visibility_home_hidden_public_desc": "Այս սերվերի ցանկացած օգտատեր կարող է դիտել այս համայնքը։ Այն չի ֆեդերացվում, և դրա գրառումները չեն երևում «Բոլորը» հոսքում։",
+    "community_visibility_home_hidden_followers": "Միայն տեղական (հաստատված հետևորդներ)",
+    "community_visibility_home_hidden_followers_desc": "Համայնքը կարող են դիտել միայն այս սերվերի հաստատված հետևորդները, մոդերատորներն ու ադմինները։ Այն չի ֆեդերացվում, և դրա գրառումները չեն երևում «Բոլորը» հոսքում։"
 }

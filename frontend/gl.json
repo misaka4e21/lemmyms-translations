@@ -656,5 +656,9 @@
     "oauth_userinfo_endpoint": "Punto de acceso Info da usuaria",
     "post_sort_type": "Tipo de ordeación de publicacións",
     "comment_sort_type": "Tipo de ordeación de comentarios",
-    "fedilink": "fedinlace"
+    "fedilink": "fedinlace",
+    "community_visibility_home_hidden_public": "Só local (pública)",
+    "community_visibility_home_hidden_public_desc": "Calquera persoa desta instancia pode ver esta comunidade. Non se federa e as súas publicacións non aparecen no feed global.",
+    "community_visibility_home_hidden_followers": "Só local (seguidores aprobados)",
+    "community_visibility_home_hidden_followers_desc": "Só os seguidores aprobados, moderadores e administradores desta instancia poden ver esta comunidade. Non se federa e as súas publicacións non aparecen no feed global."
 }

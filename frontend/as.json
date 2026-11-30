@@ -74,5 +74,9 @@
     "show_read_posts": "আনুসংগিক প'ষ্টসমূহ প্ৰদৰ্শন কৰক",
     "view_source": "উৎস চাওক",
     "subscript": "চাব্‌‍স্ক্ৰিপ্ট",
-    "spoiler": "স্পইলাৰ"
+    "spoiler": "স্পইলাৰ",
+    "community_visibility_home_hidden_public": "কেৱল স্থানীয় (সাৰ্বজনীন)",
+    "community_visibility_home_hidden_public_desc": "এই ছাৰ্ভাৰৰ যিকোনো ব্যৱহাৰকাৰীয়ে এই সমুদায়টো চাব পাৰে। ই আন ছাৰ্ভাৰৰ সৈতে সংযুক্ত নহয় আৰু ইয়াৰ পোষ্টসমূহ সকলো ফীডত দেখা নাযায়।",
+    "community_visibility_home_hidden_followers": "কেৱল স্থানীয় (অনুমোদিত অনুসৰণকাৰী)",
+    "community_visibility_home_hidden_followers_desc": "কেৱল অনুমোদিত অনুসৰণকাৰী, মডাৰেটৰ আৰু এই ছাৰ্ভাৰৰ প্ৰশাসকসকলেহে এই সমুদায়টো চাব পাৰে। ই আন ছাৰ্ভাৰৰ সৈতে সংযুক্ত নহয় আৰু ইয়াৰ পোষ্টসমূহ সকলো ফীডত দেখা নাযায়."
 }

@@ -885,5 +885,9 @@
     "image_max_avatar_size": "Taille maximale des avatars pour les utilisateurs et les communautés (en pixels)",
     "image_max_banner_size": "Taille maximale des bannières pour les utilisateurs et les communautés (en pixels)",
     "image_max_upload_size": "Taille maximale des images des publications/commentaires (en pixels)",
-    "image_allow_video_uploads": "Autoriser le téléversement de vidéos"
+    "image_allow_video_uploads": "Autoriser le téléversement de vidéos",
+    "community_visibility_home_hidden_public": "Locale uniquement (publique)",
+    "community_visibility_home_hidden_public_desc": "Tout le monde sur cette instance peut consulter cette communauté. Elle n'est pas fédérée et ses publications n'apparaissent pas dans le fil Tout.",
+    "community_visibility_home_hidden_followers": "Locale uniquement (abonnés approuvés)",
+    "community_visibility_home_hidden_followers_desc": "Seuls les abonnés approuvés, les modérateurs et les administrateurs de cette instance peuvent consulter cette communauté. Elle n'est pas fédérée et ses publications n'apparaissent pas dans le fil Tout."
 }

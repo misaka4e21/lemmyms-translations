@@ -317,5 +317,9 @@
     "undetermined_language_warning": "Advarsel: Hvis du fjerner valget \"Undetermined\" vil det meste av innholdet bli usynlig for deg.",
     "downvotes_disabled": "Nedstemming slått av",
     "enable_downvotes": "Slå på nedstemming",
-    "upvote": "Stem opp"
+    "upvote": "Stem opp",
+    "community_visibility_home_hidden_public": "Kun lokalt (offentlig)",
+    "community_visibility_home_hidden_public_desc": "Alle på denne instansen kan se fellesskapet. Det fødereres ikke, og innleggene vises ikke i Alle-strømmen.",
+    "community_visibility_home_hidden_followers": "Kun lokalt (godkjente følgere)",
+    "community_visibility_home_hidden_followers_desc": "Bare godkjente følgere, moderatorer og administratorer på denne instansen kan se fellesskapet. Det fødereres ikke, og innleggene vises ikke i Alle-strømmen."
 }

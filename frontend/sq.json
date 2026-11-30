@@ -878,5 +878,9 @@
     "cannot_combine_community_id_and_multi_community_id": "Nuk mund të kombinohet ID-ja e komunitetit dhe ID-ja e multi-komunitetit",
     "multi_community_entry_limit_reached": "Kufiri maksimal i hyrjeve është arritur për multi-komunitetin",
     "too_many_requests": "Shumë kërkesa",
-    "cannot_leave_mod": "Nuk mund të largohet nga moderatori"
+    "cannot_leave_mod": "Nuk mund të largohet nga moderatori",
+    "community_visibility_home_hidden_public": "Vetëm lokale (publike)",
+    "community_visibility_home_hidden_public_desc": "Çdokush në këtë instancë mund ta shfletojë këtë komunitet. Ai nuk federon dhe postimet e tij nuk shfaqen te rrjedha Gjithçka.",
+    "community_visibility_home_hidden_followers": "Vetëm lokale (ndjekës të miratuar)",
+    "community_visibility_home_hidden_followers_desc": "Vetëm ndjekësit e miratuar, moderatorët dhe administratorët e kësaj instance mund ta shfletojnë komunitetin. Ai nuk federon dhe postimet nuk shfaqen te rrjedha Gjithçka."
 }

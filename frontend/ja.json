@@ -635,5 +635,9 @@
     "registration_for_user": "{{name}}の登録",
     "loading_registration": "登録を読み込み中",
     "fetch_registration_error": "登録アプリケーションを取得できませんでした",
-    "community_federated": "コミュニティーを連合しました！"
+    "community_federated": "コミュニティーを連合しました！",
+    "community_visibility_home_hidden_public": "ローカルのみ（公開）",
+    "community_visibility_home_hidden_public_desc": "このインスタンスの誰でもこのコミュニティを閲覧できます。他のインスタンスとは連合せず、投稿は「すべて」フィードに表示されません。",
+    "community_visibility_home_hidden_followers": "ローカルのみ（承認済みフォロワー）",
+    "community_visibility_home_hidden_followers_desc": "このインスタンスで承認済みのフォロワー、モデレーター、管理者のみが閲覧できます。他のインスタンスとは連合せず、投稿は「すべて」フィードに表示されません。"
 }

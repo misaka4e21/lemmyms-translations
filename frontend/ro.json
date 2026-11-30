@@ -571,5 +571,9 @@
     "appoint_as_mod_are_you_sure": "Sigur dorești să desemnezi pe {{user}} ca moderator pentru {{community}}?",
     "remove_as_mod_are_you_sure": "Sigur vrei să revoci pe {{user}} din funcția de moderator pentru {{community}}?",
     "x_settings": "Setări de <1>item</1>",
-    "left_mod_team": "Ai părăsit echipa de moderatori"
+    "left_mod_team": "Ai părăsit echipa de moderatori",
+    "community_visibility_home_hidden_public": "Doar locală (publică)",
+    "community_visibility_home_hidden_public_desc": "Oricine de pe această instanță poate răsfoi această comunitate. Nu este federată, iar postările sale nu apar în fluxul Toate.",
+    "community_visibility_home_hidden_followers": "Doar locală (urmăritori aprobați)",
+    "community_visibility_home_hidden_followers_desc": "Numai urmăritorii aprobați, moderatorii și administratorii acestei instanțe pot răsfoi comunitatea. Nu este federată, iar postările sale nu apar în fluxul Toate."
 }

@@ -625,5 +625,9 @@
     "copied_to_clipboard": "Скопировано в буфер обмена",
     "max_invites_per_user_allowed": "Максимум приглашений за пользователя",
     "max_invites_allowed": "{{count}} приглашений разрешено",
-    "max_invites_allowed_one": "1 приглашение разрешено"
+    "max_invites_allowed_one": "1 приглашение разрешено",
+    "community_visibility_home_hidden_public": "Только локальная (публичная)",
+    "community_visibility_home_hidden_public_desc": "Любой пользователь этого сервера может просматривать сообщество. Оно не федерализируется, а его публикации не попадают в ленту «Все».",
+    "community_visibility_home_hidden_followers": "Только локальная (одобренные подписчики)",
+    "community_visibility_home_hidden_followers_desc": "Сообщество могут просматривать только одобренные подписчики, модераторы и администраторы этого сервера. Оно не федерализируется, а публикации не попадают в ленту «Все»."
 }

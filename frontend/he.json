@@ -606,5 +606,9 @@
     "could_not_fetch_community": "לא ניתן היה להביא את {{community}}",
     "remote_follow": "מעקב מרחוק",
     "add_tagline": "הוסף קו תג",
-    "remote_follow_modal_title": "הירשם מאתר מרוחק"
+    "remote_follow_modal_title": "הירשם מאתר מרוחק",
+    "community_visibility_home_hidden_public": "מקומי בלבד (ציבורי)",
+    "community_visibility_home_hidden_public_desc": "כל אחד בשרת הזה יכול לעיין בקהילה. היא אינה מתפדרצת והפוסטים שלה לא מופיעים בפיד הכללי.",
+    "community_visibility_home_hidden_followers": "מקומי בלבד (עוקבים שאושרו)",
+    "community_visibility_home_hidden_followers_desc": "רק עוקבים שאושרו, מנהלים ומנהלי מערכת בשרת הזה יכולים לעיין בקהילה. היא אינה מתפדרצת והפוסטים שלה לא מופיעים בפיד הכללי."
 }

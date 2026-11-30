@@ -32,5 +32,9 @@
     "number_of_comments": "{{formattedCount}} Pıkır",
     "number_of_comments_plural": "{{formattedCount}} Pıkırler",
     "number_of_posts": "{{formattedCount}} Jazba",
-    "number_of_posts_plural": "{{formattedCount}} Jazbalar"
+    "number_of_posts_plural": "{{formattedCount}} Jazbalar",
+    "community_visibility_home_hidden_public": "Тек жергілікті (ашық)",
+    "community_visibility_home_hidden_public_desc": "Осы сервердегі кез келген адам бұл қауымдастықты қарай алады. Ол басқа серверлермен федерацияланбайды және жазбалары «Барлығы» арнасында көрсетілмейді.",
+    "community_visibility_home_hidden_followers": "Тек жергілікті (мақұлданған жазылушылар)",
+    "community_visibility_home_hidden_followers_desc": "Қауымдастықты тек осы сервердегі мақұлданған жазылушылар, модераторлар және әкімшілер қарай алады. Ол федерацияланбайды және жазбалары «Барлығы» арнасында көрсетілмейді."
 }

@@ -364,5 +364,9 @@
     "cannot_leave_admin": "Du kan inte lämna servern eftersom att du är den sista kvarvarande administratören",
     "leave_admin_team": "Lämna administratörsgruppen",
     "left_admin_team": "Du har lämnat administratörsgruppen",
-    "failed_to_delete_picture": "Misslyckades att radera följande bild: {{filename}}"
+    "failed_to_delete_picture": "Misslyckades att radera följande bild: {{filename}}",
+    "community_visibility_home_hidden_public": "Endast lokalt (offentlig)",
+    "community_visibility_home_hidden_public_desc": "Alla på den här instansen kan bläddra i gemenskapen. Den federeras inte och dess inlägg visas inte i Alla-flödet.",
+    "community_visibility_home_hidden_followers": "Endast lokalt (godkända följare)",
+    "community_visibility_home_hidden_followers_desc": "Endast godkända följare, moderatorer och administratörer på den här instansen kan bläddra i gemenskapen. Den federeras inte och dess inlägg visas inte i Alla-flödet."
 }

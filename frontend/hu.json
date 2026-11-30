@@ -662,5 +662,9 @@
     "publish_in_time": "Publikálás {{time}}",
     "scheduled_publish_time": "Ütemezett publikálási idő",
     "donation_dialog_title": "LemmyMS fejlesztés támogatása",
-    "donation_dialog_button_donate": "Támogatás"
+    "donation_dialog_button_donate": "Támogatás",
+    "community_visibility_home_hidden_public": "Csak helyi (nyilvános)",
+    "community_visibility_home_hidden_public_desc": "Ezen a példányon bárki böngészheti ezt a közösséget. Nem föderálódik, és a bejegyzései nem jelennek meg a Minden hírfolyamban.",
+    "community_visibility_home_hidden_followers": "Csak helyi (jóváhagyott követők)",
+    "community_visibility_home_hidden_followers_desc": "Csak a jóváhagyott követők, moderátorok és ezen példány adminisztrátorai böngészhetik a közösséget. Nem föderálódik, és a bejegyzései nem jelennek meg a Minden hírfolyamban."
 }

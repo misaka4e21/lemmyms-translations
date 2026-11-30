@@ -878,5 +878,9 @@
     "cannot_combine_community_id_and_multi_community_id": "Не може да се комбинираат community_id и multi_community_id",
     "multi_community_entry_limit_reached": "Достигнат е максималниот број на записи за повеќе-заедница",
     "too_many_requests": "Премногу барања",
-    "cannot_leave_mod": "Не може да се напушти мод"
+    "cannot_leave_mod": "Не може да се напушти мод",
+    "community_visibility_home_hidden_public": "Само локално (јавна)",
+    "community_visibility_home_hidden_public_desc": "Секој на оваа инстанца може да ја прегледува заедницата. Таа не се федерализира и нејзините објави не се прикажуваат во општиот тек.",
+    "community_visibility_home_hidden_followers": "Само локално (одобрени следбеници)",
+    "community_visibility_home_hidden_followers_desc": "Само одобрени следбеници, модератори и администратори на оваа инстанца можат да ја прегледуваат заедницата. Таа не се федерализира и нејзините објави не се прикажуваат во општиот тек."
 }

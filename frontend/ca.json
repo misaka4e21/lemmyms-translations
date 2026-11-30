@@ -957,5 +957,9 @@
     "sort": "Ordenar",
     "read_terms_and_conditions": "Accepto els termes i condicions.",
     "show_unread_only": "Mostra només els no llegits",
-    "dead_community_title": "Comunitat morta"
+    "dead_community_title": "Comunitat morta",
+    "community_visibility_home_hidden_public": "Només local (pública)",
+    "community_visibility_home_hidden_public_desc": "Qualsevol persona d'aquesta instància pot veure aquesta comunitat. No es federa i les seves publicacions no apareixen al canal global.",
+    "community_visibility_home_hidden_followers": "Només local (seguidors aprovats)",
+    "community_visibility_home_hidden_followers_desc": "Només els seguidors aprovats, els moderadors i els administradors d'aquesta instància poden veure aquesta comunitat. No es federa i les seves publicacions no apareixen al canal global."
 }

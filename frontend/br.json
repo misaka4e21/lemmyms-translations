@@ -1,3 +1,7 @@
 {
-  "post": "postañ"
+  "post": "postañ",
+  "community_visibility_home_hidden_public": "Lec'hel hepken (publik)",
+  "community_visibility_home_hidden_public_desc": "Pep hini war an dafariad-mañ a c'hall lenn ar gumuniezh-mañ. Ne genstroll ket gant dafariaded all ha ne vez ket diskwelet hec'h embannadennoù er red All.",
+  "community_visibility_home_hidden_followers": "Lec'hel hepken (heulierien asantet)",
+  "community_visibility_home_hidden_followers_desc": "An heulierien asantet, ar verourien hag ar merourien war an dafariad-mañ hepken a c'hall lenn ar gumuniezh-mañ. Ne genstroll ket gant dafariaded all ha ne vez ket diskwelet hec'h embannadennoù er red All."
 }

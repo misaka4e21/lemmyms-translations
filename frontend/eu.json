@@ -528,5 +528,9 @@
     "unfeatured_post": "Nagusi marka kendutako bidalketa",
     "featured_post": "Nagusi bezala markatutako bidalketa",
     "uploader": "Igotzailea",
-    "uploads": "Igoerak"
+    "uploads": "Igoerak",
+    "community_visibility_home_hidden_public": "Tokikoa soilik (publikoa)",
+    "community_visibility_home_hidden_public_desc": "Instantzia honetako edonork araka dezake komunitate hau. Ez da federatzen eta haren argitalpenak ez dira Guztia jarioan agertzen.",
+    "community_visibility_home_hidden_followers": "Tokikoa soilik (onartutako jarraitzaileak)",
+    "community_visibility_home_hidden_followers_desc": "Instantzia honetako jarraitzaile onartuek, moderatzaileek eta administratzaileek soilik araka dezakete komunitatea. Ez da federatzen eta haren argitalpenak ez dira Guztia jarioan agertzen."
 }

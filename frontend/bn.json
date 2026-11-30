@@ -317,5 +317,9 @@
     "continue": "এগিয়ে যাও",
     "uploader": "আপলোডকারী",
     "uploads": "আপলোডসমূহ",
-    "oauth_providers": "সরবরাহক"
+    "oauth_providers": "সরবরাহক",
+    "community_visibility_home_hidden_public": "শুধু স্থানীয় (সর্বজনীন)",
+    "community_visibility_home_hidden_public_desc": "এই সার্ভারের যে কেউ এই কমিউনিটি দেখতে পারেন। এটি অন্য সার্ভারের সঙ্গে ফেডারেট করে না এবং এর পোস্টগুলি All ফিডে দেখা যায় না।",
+    "community_visibility_home_hidden_followers": "শুধু স্থানীয় (অনুমোদিত অনুসরণকারী)",
+    "community_visibility_home_hidden_followers_desc": "শুধু অনুমোদিত অনুসরণকারী, মডারেটর ও এই সার্ভারের প্রশাসকেরা এই কমিউনিটি দেখতে পারেন। এটি অন্য সার্ভারের সঙ্গে ফেডারেট করে না এবং এর পোস্টগুলি All ফিডে দেখা যায় না।"
 }

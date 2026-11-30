@@ -397,5 +397,9 @@
     "purge_success": "Aqueste element es estat corrèctament purgat.",
     "subscribe_pending": "Abonament en espèra",
     "hide_modlog_mod_names": "Rescondre los nom dels moderators dins los logs",
-    "view_all_comments": "Veire totes los comentaris"
+    "view_all_comments": "Veire totes los comentaris",
+    "community_visibility_home_hidden_public": "Locala solament (publica)",
+    "community_visibility_home_hidden_public_desc": "Qualqu'un sus aquesta instància pòt consultar aquesta comunitat. Es pas federada e sos messatges apareisson pas dins lo flux Tot.",
+    "community_visibility_home_hidden_followers": "Locala solament (seguidors aprovats)",
+    "community_visibility_home_hidden_followers_desc": "Sols los seguidors aprovats, moderators e administrators d'aquesta instància pòdon consultar la comunitat. Es pas federada e sos messatges apareisson pas dins lo flux Tot."
 }

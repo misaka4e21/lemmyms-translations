@@ -643,5 +643,9 @@
     "oauth_config": "Configuración de OAuth",
     "oauth_providers": "Proveedores",
     "add_oauth_provider": "Añadir proveedor",
-    "deleting_oauth_provider": "Eliminando proveedor..."
+    "deleting_oauth_provider": "Eliminando proveedor...",
+    "community_visibility_home_hidden_public": "Solo local (pública)",
+    "community_visibility_home_hidden_public_desc": "Cualquier persona de esta instancia puede ver esta comunidad. No se federa y sus publicaciones no aparecen en el feed global.",
+    "community_visibility_home_hidden_followers": "Solo local (seguidores aprobados)",
+    "community_visibility_home_hidden_followers_desc": "Solo los seguidores aprobados, moderadores y administradores de esta instancia pueden ver esta comunidad. No se federa y sus publicaciones no aparecen en el feed global."
 }

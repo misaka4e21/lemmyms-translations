@@ -957,5 +957,9 @@
     "add_community": "Dodaj zajednicu",
     "community_added": "Zajednica je dodana",
     "community_removed": "Zajednica je uklonjena",
-    "create_multi_community": "Stvorite multi-zajednice"
+    "create_multi_community": "Stvorite multi-zajednice",
+    "community_visibility_home_hidden_public": "Samo lokalno (javno)",
+    "community_visibility_home_hidden_public_desc": "Svako na ovoj instanci može pregledati ovu zajednicu. Ne federira se i njene objave se ne prikazuju u općem feedu.",
+    "community_visibility_home_hidden_followers": "Samo lokalno (odobreni pratioci)",
+    "community_visibility_home_hidden_followers_desc": "Samo odobreni pratioci, moderatori i administratori na ovoj instanci mogu pregledati zajednicu. Ne federira se i njene objave se ne prikazuju u općem feedu."
 }

@@ -482,5 +482,9 @@
     "registration_closed": "Registrácia uzatvorená",
     "enable_nsfw": "Povoliť citlivý obsah",
     "default_theme": "Predvolený motív",
-    "legal_information": "Právne informácie"
+    "legal_information": "Právne informácie",
+    "community_visibility_home_hidden_public": "Iba lokálna (verejná)",
+    "community_visibility_home_hidden_public_desc": "Túto komunitu môže prehliadať ktokoľvek na tejto inštancii. Nefederuje sa a jej príspevky sa nezobrazujú vo feede Všetko.",
+    "community_visibility_home_hidden_followers": "Iba lokálna (schválení sledovatelia)",
+    "community_visibility_home_hidden_followers_desc": "Komunitu môžu prehliadať iba schválení sledovatelia, moderátori a správcovia tejto inštancie. Nefederuje sa a jej príspevky sa nezobrazujú vo feede Všetko."
 }

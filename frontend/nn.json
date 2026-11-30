@@ -666,5 +666,9 @@
     "upvoted": "Opprøysta",
     "share_post": "Del innlegg",
     "lock_post": "Lås innlegg",
-    "unlock_post": "Lås opp innlegg"
+    "unlock_post": "Lås opp innlegg",
+    "community_visibility_home_hidden_public": "Berre lokalt (offentleg)",
+    "community_visibility_home_hidden_public_desc": "Alle på denne instansen kan sjå fellesskapet. Det vert ikkje føderert, og innlegga vert ikkje viste i Alle-straumen.",
+    "community_visibility_home_hidden_followers": "Berre lokalt (godkjende følgjarar)",
+    "community_visibility_home_hidden_followers_desc": "Berre godkjende følgjarar, moderatorar og administratorar på denne instansen kan sjå fellesskapet. Det vert ikkje føderert, og innlegga vert ikkje viste i Alle-straumen."
 }

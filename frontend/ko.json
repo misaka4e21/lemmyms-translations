@@ -486,5 +486,9 @@
     "removed_mod": "제거된 중재자",
     "removing_mod": "중재자 삭제 중",
     "appointing_mod": "중재자 설정 중",
-    "appointed_mod": "중재자 설정 됨"
+    "appointed_mod": "중재자 설정 됨",
+    "community_visibility_home_hidden_public": "로컬 전용 (공개)",
+    "community_visibility_home_hidden_public_desc": "이 인스턴스의 누구나 이 커뮤니티를 볼 수 있습니다. 다른 인스턴스와 연합하지 않으며 게시물은 전체 피드에 표시되지 않습니다.",
+    "community_visibility_home_hidden_followers": "로컬 전용 (승인된 팔로워)",
+    "community_visibility_home_hidden_followers_desc": "이 인스턴스의 승인된 팔로워, 운영자, 관리자만 이 커뮤니티를 볼 수 있습니다. 다른 인스턴스와 연합하지 않으며 게시물은 전체 피드에 표시되지 않습니다."
 }

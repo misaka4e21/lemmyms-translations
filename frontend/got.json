@@ -33,5 +33,9 @@
     "reporter": "Usspilla",
     "bio": "Libainmelei",
     "what_is": "Hwa ist",
-    "time": "Þeihs"
+    "time": "Þeihs",
+    "community_visibility_home_hidden_public": "Local only (public)",
+    "community_visibility_home_hidden_public_desc": "Anyone on this instance can browse this non-federated community. Its posts do not appear in the All feed.",
+    "community_visibility_home_hidden_followers": "Local only (approved followers)",
+    "community_visibility_home_hidden_followers_desc": "Only approved followers, moderators, and administrators on this instance can browse this non-federated community. Its posts do not appear in the All feed."
 }

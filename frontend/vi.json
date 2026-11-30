@@ -371,5 +371,9 @@
     "restored_post": "Bài đăng đã được khôi phục",
     "restored_comment": "Bình luận đã khôi phục",
     "restore_comment": "Khôi phục bình luận",
-    "removed_comment": "Bình luận đã xóa"
+    "removed_comment": "Bình luận đã xóa",
+    "community_visibility_home_hidden_public": "Chỉ trong máy chủ này (công khai)",
+    "community_visibility_home_hidden_public_desc": "Mọi người trên máy chủ này đều có thể xem cộng đồng. Cộng đồng không liên kết liên máy chủ và bài đăng không xuất hiện trong bảng tin Tất cả.",
+    "community_visibility_home_hidden_followers": "Chỉ trong máy chủ này (người theo dõi được duyệt)",
+    "community_visibility_home_hidden_followers_desc": "Chỉ người theo dõi được duyệt, điều hành viên và quản trị viên trên máy chủ này mới có thể xem cộng đồng. Cộng đồng không liên kết liên máy chủ và bài đăng không xuất hiện trong bảng tin Tất cả."
 }

@@ -610,5 +610,9 @@
     "upvote_percentage": "{{formattedCount}}% por-voĉdonita",
     "uploader": "Alŝutinto",
     "uploads": "Alŝutoj",
-    "rate_limit_info": "LemmyMS povas limigi petojn laŭ IP-adreso por kelkaj agoj. La ofteca limiga"
+    "rate_limit_info": "LemmyMS povas limigi petojn laŭ IP-adreso por kelkaj agoj. La ofteca limiga",
+    "community_visibility_home_hidden_public": "Nur loka (publika)",
+    "community_visibility_home_hidden_public_desc": "Ĉiu en ĉi tiu instanco povas vidi ĉi tiun komunumon. Ĝi ne federacias kaj ĝiaj afiŝoj ne aperas en la fluo Ĉio.",
+    "community_visibility_home_hidden_followers": "Nur loka (aprobitaj sekvantoj)",
+    "community_visibility_home_hidden_followers_desc": "Nur aprobitaj sekvantoj, moderigantoj kaj administrantoj en ĉi tiu instanco povas vidi la komunumon. Ĝi ne federacias kaj ĝiaj afiŝoj ne aperas en la fluo Ĉio."
 }

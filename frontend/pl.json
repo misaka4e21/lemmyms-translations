@@ -682,5 +682,9 @@
     "show_content": "Pokaż treść",
     "donation_dialog_title": "Wesprzyj rozwój Lemmiego",
     "donation_dialog_button_donate": "Wesprzyj",
-    "donation_dialog_button_hide": "Ukryj"
+    "donation_dialog_button_hide": "Ukryj",
+    "community_visibility_home_hidden_public": "Tylko lokalna (publiczna)",
+    "community_visibility_home_hidden_public_desc": "Każdy w tej instancji może przeglądać tę społeczność. Nie jest federowana, a jej wpisy nie pojawiają się w kanale Wszystkie.",
+    "community_visibility_home_hidden_followers": "Tylko lokalna (zatwierdzeni obserwujący)",
+    "community_visibility_home_hidden_followers_desc": "Społeczność mogą przeglądać tylko zatwierdzeni obserwujący, moderatorzy i administratorzy tej instancji. Nie jest federowana, a jej wpisy nie pojawiają się w kanale Wszystkie."
 }

@@ -459,5 +459,9 @@
     "appointing_admin": "",
     "appoint_as_admin_are_you_sure": "Kas oled kindel, et soovid määrata kasutaja {{user}} instantsi {{instance}} administraatoriks?",
     "blur_nsfw": "Hägusta tööks mittesobilik sisu",
-    "oauth_client_id": "Kliendi ID"
+    "oauth_client_id": "Kliendi ID",
+    "community_visibility_home_hidden_public": "Ainult kohalik (avalik)",
+    "community_visibility_home_hidden_public_desc": "Igaüks selles serveris saab seda kogukonda sirvida. Seda ei födereerita ja selle postitusi ei näidata Kõik-voos.",
+    "community_visibility_home_hidden_followers": "Ainult kohalik (heaks kiidetud jälgijad)",
+    "community_visibility_home_hidden_followers_desc": "Seda kogukonda saavad sirvida ainult heaks kiidetud jälgijad, moderaatorid ja selle serveri administraatorid. Seda ei födereerita ja selle postitusi ei näidata Kõik-voos."
 }

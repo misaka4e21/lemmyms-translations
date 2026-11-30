@@ -878,5 +878,9 @@
     "cannot_combine_community_id_and_multi_community_id": "Ni mogoče kombinirati id skupnosti in id več-skupnosti",
     "multi_community_entry_limit_reached": "Dosežena največja omejitev vnosov za več-skupnost",
     "too_many_requests": "Preveč zahtevkov",
-    "cannot_leave_mod": "Ne morem zapustiti moderatorja"
+    "cannot_leave_mod": "Ne morem zapustiti moderatorja",
+    "community_visibility_home_hidden_public": "Samo lokalno (javno)",
+    "community_visibility_home_hidden_public_desc": "To skupnost lahko brska vsakdo na tem strežniku. Ne federira se, njene objave pa niso prikazane v viru Vse.",
+    "community_visibility_home_hidden_followers": "Samo lokalno (odobreni sledilci)",
+    "community_visibility_home_hidden_followers_desc": "To skupnost lahko brskajo samo odobreni sledilci, moderatorji in skrbniki na tem strežniku. Ne federira se, njene objave pa niso prikazane v viru Vse."
 }

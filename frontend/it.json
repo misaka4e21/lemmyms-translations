@@ -598,5 +598,9 @@
     "number_of_local_subscribers_0": "{{formattedCount}} iscritto locale",
     "number_of_local_subscribers_1": "{{formattedCount}} iscritti locali",
     "number_of_local_subscribers_2": "{{formattedCount}} iscritti locali",
-    "donation_dialog_button_hide": "Nascondi"
+    "donation_dialog_button_hide": "Nascondi",
+    "community_visibility_home_hidden_public": "Solo locale (pubblica)",
+    "community_visibility_home_hidden_public_desc": "Chiunque su questa istanza può consultare questa comunità. Non viene federata e i suoi post non appaiono nel feed Tutto.",
+    "community_visibility_home_hidden_followers": "Solo locale (follower approvati)",
+    "community_visibility_home_hidden_followers_desc": "Solo i follower approvati, i moderatori e gli amministratori di questa istanza possono consultare la comunità. Non viene federata e i suoi post non appaiono nel feed Tutto."
 }

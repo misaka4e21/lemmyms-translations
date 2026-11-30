@@ -252,5 +252,9 @@
     "next": "Nesaf",
     "sidebar": "Bar Ochr",
     "description": "Disgrifiad",
-    "enable_nsfw": "Galluogi NSFW"
+    "enable_nsfw": "Galluogi NSFW",
+    "community_visibility_home_hidden_public": "Lleol yn unig (cyhoeddus)",
+    "community_visibility_home_hidden_public_desc": "Gall unrhyw un ar yr enghraifft hon bori'r gymuned hon. Nid yw'n ffedereiddio ac nid yw ei chofnodion yn ymddangos yn y ffrwd All.",
+    "community_visibility_home_hidden_followers": "Lleol yn unig (dilynwyr cymeradwy)",
+    "community_visibility_home_hidden_followers_desc": "Dim ond dilynwyr cymeradwy, cymedrolwyr a gweinyddwyr ar yr enghraifft hon all bori'r gymuned. Nid yw'n ffedereiddio ac nid yw ei chofnodion yn ymddangos yn y ffrwd All."
 }

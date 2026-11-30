@@ -1,1 +1,6 @@
-{}
+{
+  "community_visibility_home_hidden_public": "Aðeins staðbundið (opin)",
+  "community_visibility_home_hidden_public_desc": "Allir á þessu tilviki geta skoðað þetta samfélag. Það er ekki samtengt við önnur tilvik og færslur þess birtast ekki í Allt-straumnum.",
+  "community_visibility_home_hidden_followers": "Aðeins staðbundið (samþykktir fylgjendur)",
+  "community_visibility_home_hidden_followers_desc": "Aðeins samþykktir fylgjendur, stjórnendur og kerfisstjórar á þessu tilviki geta skoðað samfélagið. Það er ekki samtengt við önnur tilvik og færslur þess birtast ekki í Allt-straumnum."
+}

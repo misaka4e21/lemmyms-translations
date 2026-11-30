@@ -560,5 +560,9 @@
     "content_warning": "Peringatan Konten",
     "block_urls": "Blokir URL",
     "block_urls_placeholder": "Masukkan URL yang ingin kamu blokir di sini, satu URL per satu baris.",
-    "hide_hidden_posts": "Sembunyikan pos yang disembunyikan"
+    "hide_hidden_posts": "Sembunyikan pos yang disembunyikan",
+    "community_visibility_home_hidden_public": "Lokal saja (publik)",
+    "community_visibility_home_hidden_public_desc": "Siapa pun di instans ini dapat melihat komunitas ini. Komunitas ini tidak difederasikan dan kirimannya tidak muncul di umpan Semua.",
+    "community_visibility_home_hidden_followers": "Lokal saja (pengikut yang disetujui)",
+    "community_visibility_home_hidden_followers_desc": "Hanya pengikut yang disetujui, moderator, dan administrator di instans ini yang dapat melihat komunitas ini. Komunitas ini tidak difederasikan dan kirimannya tidak muncul di umpan Semua."
 }

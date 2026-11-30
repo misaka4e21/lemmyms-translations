@@ -569,5 +569,9 @@
     "too_many_images_upload_2": "لقد تجاوزت الحد المسموح به من صورتين للرفع. فضلاً، اختر عدداً أقل من الصور.",
     "too_many_images_upload_3": "لقد تجاوزت الحد المسموح به من {{formattedCount}} صور للرفع. فضلاً، اختر عدداً أقل من الصور.",
     "too_many_images_upload_4": "لقد تجاوزت الحد المسموح به من {{formattedCount}} صورة للرفع. فضلاً، اختر عدداً أقل من الصور.",
-    "too_many_images_upload_5": "لقد تجاوزت الحد المسموح به من {{formattedCount}} صورة للرفع. فضلاً، اختر عدداً أقل من الصور."
+    "too_many_images_upload_5": "لقد تجاوزت الحد المسموح به من {{formattedCount}} صورة للرفع. فضلاً، اختر عدداً أقل من الصور.",
+    "community_visibility_home_hidden_public": "محلي فقط (عام)",
+    "community_visibility_home_hidden_public_desc": "يمكن لأي مستخدم على هذا الخادم تصفح هذا المجتمع. لا يتصل بخوادم أخرى ولا تظهر منشوراته في موجز الكل.",
+    "community_visibility_home_hidden_followers": "محلي فقط (للمتابعين الموافق عليهم)",
+    "community_visibility_home_hidden_followers_desc": "لا يمكن تصفح هذا المجتمع إلا للمتابعين الموافق عليهم والمشرفين والمديرين على هذا الخادم. لا يتصل بخوادم أخرى ولا تظهر منشوراته في موجز الكل."
 }

@@ -1002,5 +1002,9 @@
     "max_uses": "Suurin määrä käyttökertoja",
     "uses": "Käyttökertoja",
     "invite_token": "Kutsupoletti",
-    "max_invites_per_user_allowed": "Suurin kutsuen määrä käyttäjää kohti"
+    "max_invites_per_user_allowed": "Suurin kutsuen määrä käyttäjää kohti",
+    "community_visibility_home_hidden_public": "Vain paikallinen (julkinen)",
+    "community_visibility_home_hidden_public_desc": "Kuka tahansa tällä palvelimella voi selata tätä yhteisöä. Sitä ei federoida, eivätkä sen julkaisut näy Kaikki-syötteessä.",
+    "community_visibility_home_hidden_followers": "Vain paikallinen (hyväksytyt seuraajat)",
+    "community_visibility_home_hidden_followers_desc": "Vain hyväksytyt seuraajat, valvojat ja tämän palvelimen ylläpitäjät voivat selata yhteisöä. Sitä ei federoida, eivätkä sen julkaisut näy Kaikki-syötteessä."
 }
